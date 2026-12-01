@@ -1,0 +1,1 @@
+Attached to this repository is the accdb file which contains the SQL queries to clean the data, the xlsx export of such, the python to perform logistic regression, and the final written analysis report.
